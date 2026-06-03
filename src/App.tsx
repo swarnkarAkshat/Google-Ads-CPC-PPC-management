@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Bot, Sparkles, Mail } from 'lucide-react';
+import { Mail } from 'lucide-react';
 import CampaignInputs from './components/CampaignInputs';
 import CampaignOutput from './components/CampaignOutput';
 

@@ -1,7 +1,7 @@
 import React from 'react';
 import { 
   Bot, Copy, Download, Type, AlignLeft, Tag, 
-  PieChart, MousePointerClick, Megaphone, Sparkles 
+  PieChart, MousePointerClick, Sparkles 
 } from 'lucide-react';
 
 interface CampaignOutputProps {
